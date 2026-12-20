@@ -4,6 +4,9 @@
 export default function AdaChat() {
   const handle = process.env.NEXT_PUBLIC_ADA_HANDLE;
   if (!handle || !/^[a-z0-9-]+$/i.test(handle)) return null;
+  // Optional: only if Ada's Installation page shows a non-default cluster (e.g. "eu").
+  const cluster = process.env.NEXT_PUBLIC_ADA_CLUSTER;
+  const clusterOpt = cluster && /^[a-z0-9-]+$/i.test(cluster) ? `, cluster: ${JSON.stringify(cluster)}` : "";
   const code = `import { createAdaEmbedInterface } from "https://messaging-assets.ada.support/sdk.js";
 let metaFields = {};
 try {
@@ -11,6 +14,6 @@ try {
   if (m) metaFields = JSON.parse(decodeURIComponent(m[1]));
 } catch (e) {}
 const adaEmbed = createAdaEmbedInterface();
-await adaEmbed.start({ handle: ${JSON.stringify(handle)}, metaFields });`;
+await adaEmbed.start({ handle: ${JSON.stringify(handle)}${clusterOpt}, metaFields });`;
   return <script type="module" dangerouslySetInnerHTML={{ __html: code }} />;
 }
