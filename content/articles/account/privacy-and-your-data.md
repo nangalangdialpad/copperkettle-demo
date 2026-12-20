@@ -53,7 +53,7 @@ Use a unique password and turn on two-step verification in My Account > Security
 
 ## Related articles
 
-- [How do I delete my account?](/articles/account/delete-your-account)
-- [Two-step verification](/articles/account/two-step-verification)
-- [Communication preferences](/articles/account/communication-preferences)
-- [Update your name or phone number](/articles/account/update-name-or-phone)
+- [How do I delete my account?](/help/account/delete-your-account)
+- [Two-step verification](/help/account/two-step-verification)
+- [Communication preferences](/help/account/communication-preferences)
+- [Update your name or phone number](/help/account/update-name-or-phone)

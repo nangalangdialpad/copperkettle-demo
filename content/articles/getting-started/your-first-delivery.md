@@ -40,7 +40,7 @@ After your first order, your subscription renews automatically on the frequency 
 
 ## Related articles
 
-- [Roast days and freshness](/articles/getting-started/roast-days-and-freshness)
-- [Storing your coffee](/articles/getting-started/storing-your-coffee)
-- [Renewal dates and the change cutoff](/articles/subscriptions/renewal-dates-and-cutoff)
-- [How to check your renewal date](/articles/subscriptions/check-my-renewal-date)
+- [Roast days and freshness](/help/getting-started/roast-days-and-freshness)
+- [Storing your coffee](/help/getting-started/storing-your-coffee)
+- [Renewal dates and the change cutoff](/help/subscriptions/renewal-dates-and-cutoff)
+- [How to check your renewal date](/help/subscriptions/check-my-renewal-date)

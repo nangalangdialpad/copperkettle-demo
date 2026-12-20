@@ -44,7 +44,7 @@ Copper Club members also get one free Roaster Swap each month to exchange a bag 
 
 ## Related articles
 
-- [Love It Guarantee FAQ](/articles/returns-refunds/love-it-guarantee-faq)
-- [Refund timelines](/articles/returns-refunds/refund-timelines)
-- [Swap your coffee](/articles/subscriptions/swap-your-coffee)
-- [Roaster Swap](/articles/copper-club/roaster-swap)
+- [Love It Guarantee FAQ](/help/returns-refunds/love-it-guarantee-faq)
+- [Refund timelines](/help/returns-refunds/refund-timelines)
+- [Swap your coffee](/help/subscriptions/swap-your-coffee)
+- [Roaster Swap](/help/copper-club/roaster-swap)

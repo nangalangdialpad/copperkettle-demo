@@ -39,6 +39,6 @@ Each subscription delivery creates its own order with its own number, so you can
 
 ## Related articles
 
-- [Order statuses explained](/articles/orders-shipping/order-statuses-explained)
-- [Delivery times](/articles/orders-shipping/delivery-times)
-- [Order says delivered but is missing](/articles/orders-shipping/order-says-delivered-but-missing)
+- [Order statuses explained](/help/orders-shipping/order-statuses-explained)
+- [Delivery times](/help/orders-shipping/delivery-times)
+- [Order says delivered but is missing](/help/orders-shipping/order-says-delivered-but-missing)

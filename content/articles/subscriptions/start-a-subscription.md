@@ -48,6 +48,6 @@ You can skip, pause, swap your coffee, change your plan or cancel any time in My
 
 ## Related articles
 
-- [Which subscription plan should I choose?](/articles/getting-started/choosing-a-plan)
-- [What to expect from your first delivery](/articles/getting-started/your-first-delivery)
-- [Renewal dates and the change cutoff](/articles/subscriptions/renewal-dates-and-cutoff)
+- [Which subscription plan should I choose?](/help/getting-started/choosing-a-plan)
+- [What to expect from your first delivery](/help/getting-started/your-first-delivery)
+- [Renewal dates and the change cutoff](/help/subscriptions/renewal-dates-and-cutoff)

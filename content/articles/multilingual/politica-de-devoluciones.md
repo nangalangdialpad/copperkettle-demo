@@ -48,7 +48,7 @@ Copperkettle Care atiende de lunes a viernes, de 8:00 a. m. a 6:00 p. m., hora d
 
 ## Artículos relacionados
 
-- [Love It Guarantee](/articles/returns-refunds/love-it-guarantee)
-- [Return gear](/articles/returns-refunds/return-gear)
-- [Refund timelines](/articles/returns-refunds/refund-timelines)
-- [Damaged order](/articles/orders-shipping/damaged-order)
+- [Love It Guarantee](/help/returns-refunds/love-it-guarantee)
+- [Return gear](/help/returns-refunds/return-gear)
+- [Refund timelines](/help/returns-refunds/refund-timelines)
+- [Damaged order](/help/orders-shipping/damaged-order)

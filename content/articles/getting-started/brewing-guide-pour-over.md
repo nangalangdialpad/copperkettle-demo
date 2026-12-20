@@ -41,7 +41,7 @@ Pour-over highlights bright, delicate flavours. Lantern Light, with its jasmine 
 
 ## Related articles
 
-- [Choosing a grind](/articles/getting-started/choosing-a-grind)
-- [Which Copperkettle coffee is right for me?](/articles/getting-started/choosing-your-coffee)
-- [How to brew with a French press](/articles/getting-started/brewing-guide-french-press)
-- [How to brew with a drip coffee machine](/articles/getting-started/brewing-guide-drip-machine)
+- [Choosing a grind](/help/getting-started/choosing-a-grind)
+- [Which Copperkettle coffee is right for me?](/help/getting-started/choosing-your-coffee)
+- [How to brew with a French press](/help/getting-started/brewing-guide-french-press)
+- [How to brew with a drip coffee machine](/help/getting-started/brewing-guide-drip-machine)

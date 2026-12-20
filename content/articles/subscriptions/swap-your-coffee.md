@@ -45,7 +45,7 @@ If a coffee you received isn't for you, our Love It Guarantee lets you contact u
 
 ## Related articles
 
-- [Which Copperkettle coffee is right for me?](/articles/getting-started/choosing-your-coffee)
-- [Change the grind for your subscription](/articles/subscriptions/change-grind-for-subscription)
-- [What is Roaster's Choice?](/articles/subscriptions/what-is-roasters-choice)
-- [Renewal dates and the change cutoff](/articles/subscriptions/renewal-dates-and-cutoff)
+- [Which Copperkettle coffee is right for me?](/help/getting-started/choosing-your-coffee)
+- [Change the grind for your subscription](/help/subscriptions/change-grind-for-subscription)
+- [What is Roaster's Choice?](/help/subscriptions/what-is-roasters-choice)
+- [Renewal dates and the change cutoff](/help/subscriptions/renewal-dates-and-cutoff)

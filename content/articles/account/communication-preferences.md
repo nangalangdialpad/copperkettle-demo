@@ -55,7 +55,7 @@ Copperkettle doesn't have a phone line and doesn't send marketing by text messag
 
 ## Related articles
 
-- [Change your email address](/articles/account/change-your-email)
-- [Privacy and your data](/articles/account/privacy-and-your-data)
-- [What happens when prices change?](/articles/billing-payments/price-changes)
-- [Limited releases](/articles/shop-gifts-rewards/limited-releases)
+- [Change your email address](/help/account/change-your-email)
+- [Privacy and your data](/help/account/privacy-and-your-data)
+- [What happens when prices change?](/help/billing-payments/price-changes)
+- [Limited releases](/help/shop-gifts-rewards/limited-releases)

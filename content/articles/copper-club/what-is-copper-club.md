@@ -43,6 +43,6 @@ You can cancel anytime. If you cancel within the first 30 days, you receive a pr
 
 ## Related articles
 
-- [How do I join Copper Club?](/articles/copper-club/join-copper-club)
-- [Copper Club perks explained](/articles/copper-club/copper-club-perks)
-- [Cancel your Copper Club membership](/articles/copper-club/cancel-copper-club)
+- [How do I join Copper Club?](/help/copper-club/join-copper-club)
+- [Copper Club perks explained](/help/copper-club/copper-club-perks)
+- [Cancel your Copper Club membership](/help/copper-club/cancel-copper-club)

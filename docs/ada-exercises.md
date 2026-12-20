@@ -8,8 +8,8 @@ Check every answer against [`company-facts.md`](company-facts.md): it is the com
 ## Level 1: Knowledge
 
 **1.1 Import the help center**
-1. In Ada, add a website source pointing at the site root and excluding `/account, /console, /api, /about-this-demo` (see README step 4).
-2. When the sync finishes, count the imported articles. You should see about 104 help articles plus a few storefront pages (home, shop, plans).
+1. In Ada, add a website source starting from `https://<your-site>/help` (see README step 4).
+2. When the sync finishes, count the imported articles: 104 articles plus the Help Center home and 9 category pages (about 114).
 3. Ask: *"How do I skip a delivery?"*, *"Do you ship to Canada?"*, *"What grind should I pick for French press?"*
 
 **1.2 Find the deliberate mistakes**

@@ -43,6 +43,6 @@ If you try a coffee and do not love it, our Love It Guarantee lets you contact u
 
 ## Related articles
 
-- [Choosing a grind](/articles/getting-started/choosing-a-grind)
-- [Which subscription plan should I choose?](/articles/getting-started/choosing-a-plan)
-- [Swap the coffee in your subscription](/articles/subscriptions/swap-your-coffee)
+- [Choosing a grind](/help/getting-started/choosing-a-grind)
+- [Which subscription plan should I choose?](/help/getting-started/choosing-a-plan)
+- [Swap the coffee in your subscription](/help/subscriptions/swap-your-coffee)

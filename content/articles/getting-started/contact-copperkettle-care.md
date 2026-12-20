@@ -48,6 +48,6 @@ Many tasks are quicker to do yourself in **My Account**, including skipping, pau
 
 ## Related articles
 
-- [How does Copperkettle Coffee Club work?](/articles/getting-started/how-copperkettle-works)
-- [Renewal dates and the change cutoff](/articles/subscriptions/renewal-dates-and-cutoff)
-- [Everything about your subscription](/articles/subscriptions/everything-about-your-subscription)
+- [How does Copperkettle Coffee Club work?](/help/getting-started/how-copperkettle-works)
+- [Renewal dates and the change cutoff](/help/subscriptions/renewal-dates-and-cutoff)
+- [Everything about your subscription](/help/subscriptions/everything-about-your-subscription)

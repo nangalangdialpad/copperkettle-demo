@@ -24,7 +24,7 @@ export default async function CategoryPage({ params }) {
       <ul className="article-list">
         {list.map((a) => (
           <li key={a.slug} lang={a.lang}>
-            <Link href={`/articles/${category}/${a.slug}`}>{a.title}</Link>
+            <Link href={`/help/${category}/${a.slug}`}>{a.title}</Link>
             {a.audience === "copper-club" && <span className="badge">Copper Club</span>}
             <div className="muted small">{a.summary}</div>
           </li>

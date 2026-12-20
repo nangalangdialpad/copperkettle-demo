@@ -42,6 +42,6 @@ Drip grind is a medium grind designed for these machines. Espresso grind is too 
 
 ## Related articles
 
-- [Choosing a grind](/articles/getting-started/choosing-a-grind)
-- [How should I store my coffee?](/articles/getting-started/storing-your-coffee)
-- [How to brew pour-over coffee](/articles/getting-started/brewing-guide-pour-over)
+- [Choosing a grind](/help/getting-started/choosing-a-grind)
+- [How should I store my coffee?](/help/getting-started/storing-your-coffee)
+- [How to brew pour-over coffee](/help/getting-started/brewing-guide-pour-over)

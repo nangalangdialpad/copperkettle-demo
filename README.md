@@ -63,8 +63,9 @@ Row Level Security is on for every table and there are no public policies, so th
 ### 4. Ada
 Use a sandbox or learning AI Agent, not one that serves real customers.
 1. **Knowledge:** Config → AI Agent → Knowledge → **Add source → Website**.
-   - Content: *Every webpage starting from one URL* → `https://<your-site>/`
-   - Exclude pages: `/account, /console, /api, /about-this-demo`
+   - Content: *Every webpage starting from one URL* → `https://<your-site>/help`
+     (Ada only imports pages whose address starts with this URL, so this imports exactly the help center:
+     `/help`, the 9 category pages and the 104 articles at `/help/<category>/<slug>`.)
    - Then wait for the first sync to finish (articles show in the list).
 2. **API tools:** Config → AI Agent → Tools → **Manage tokens → New token** → Static value = your `ADA_API_TOKEN`. Then create tools as described in [`docs/api.md`](docs/api.md).
 3. **Chat widget on the site:** in Vercel set `NEXT_PUBLIC_ADA_HANDLE` to your AI Agent's handle, then **Deployments → Redeploy**. A chat button appears on every page. When a demo customer is signed in at `/account`, the widget passes `email`, `customer_id`, `first_name` and `is_copper_club` to Ada as metaFields.

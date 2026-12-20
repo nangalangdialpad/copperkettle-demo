@@ -37,7 +37,7 @@ ParcelPath, our delivery partner, emails you a tracking link when your label is 
 
 ## Related articles
 
-- [Shipping options and rates](/articles/orders-shipping/shipping-options-and-rates)
-- [Delivery times](/articles/orders-shipping/delivery-times)
-- [Track my order](/articles/orders-shipping/track-my-order)
-- [PO boxes and apartments](/articles/orders-shipping/po-boxes-and-apartments)
+- [Shipping options and rates](/help/orders-shipping/shipping-options-and-rates)
+- [Delivery times](/help/orders-shipping/delivery-times)
+- [Track my order](/help/orders-shipping/track-my-order)
+- [PO boxes and apartments](/help/orders-shipping/po-boxes-and-apartments)

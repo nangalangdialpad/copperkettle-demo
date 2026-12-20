@@ -37,6 +37,6 @@ Copperkettle ships only to the United States and Canada. Express isn't available
 
 ## Related articles
 
-- [Copper Club perks explained](/articles/copper-club/copper-club-perks)
-- [Shipping options and rates](/articles/orders-shipping/shipping-options-and-rates)
-- [Shipping to Canada](/articles/orders-shipping/shipping-to-canada)
+- [Copper Club perks explained](/help/copper-club/copper-club-perks)
+- [Shipping options and rates](/help/orders-shipping/shipping-options-and-rates)
+- [Shipping to Canada](/help/orders-shipping/shipping-to-canada)

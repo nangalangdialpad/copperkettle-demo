@@ -43,6 +43,6 @@ Escribe al equipo de Copperkettle Care a care@copperkettle.example. Nuestro hora
 
 ## Artículos relacionados
 
-- [Cancelar tu suscripción](/articles/multilingual/cancelar-suscripcion)
-- [Skip a delivery](/articles/subscriptions/skip-a-delivery)
-- [Pause your subscription](/articles/subscriptions/pause-your-subscription)
+- [Cancelar tu suscripción](/help/multilingual/cancelar-suscripcion)
+- [Skip a delivery](/help/subscriptions/skip-a-delivery)
+- [Pause your subscription](/help/subscriptions/pause-your-subscription)

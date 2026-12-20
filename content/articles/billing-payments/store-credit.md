@@ -42,7 +42,7 @@ Your current balance is shown in My Account > Store credit. Kettle, our chat ass
 
 ## Related articles
 
-- [Check my store credit balance](/articles/billing-payments/check-my-store-credit-balance)
-- [Refer a friend](/articles/shop-gifts-rewards/refer-a-friend)
-- [Refunds to a gift card or store credit](/articles/returns-refunds/refund-to-gift-card-or-store-credit)
-- [Redeem a gift card](/articles/shop-gifts-rewards/redeem-a-gift-card)
+- [Check my store credit balance](/help/billing-payments/check-my-store-credit-balance)
+- [Refer a friend](/help/shop-gifts-rewards/refer-a-friend)
+- [Refunds to a gift card or store credit](/help/returns-refunds/refund-to-gift-card-or-store-credit)
+- [Redeem a gift card](/help/shop-gifts-rewards/redeem-a-gift-card)

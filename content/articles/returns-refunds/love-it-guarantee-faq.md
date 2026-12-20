@@ -54,6 +54,6 @@ Chat with Kettle, our chat assistant, or email care@copperkettle.example with yo
 
 ## Related articles
 
-- [Love It Guarantee](/articles/returns-refunds/love-it-guarantee)
-- [Refund timelines](/articles/returns-refunds/refund-timelines)
-- [Damaged order](/articles/orders-shipping/damaged-order)
+- [Love It Guarantee](/help/returns-refunds/love-it-guarantee)
+- [Refund timelines](/help/returns-refunds/refund-timelines)
+- [Damaged order](/help/orders-shipping/damaged-order)

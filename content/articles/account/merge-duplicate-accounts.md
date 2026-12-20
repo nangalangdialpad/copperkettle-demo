@@ -50,7 +50,7 @@ Kettle, our chat assistant, can help you figure out which email addresses your a
 
 ## Related articles
 
-- [Create an account](/articles/account/create-an-account)
-- [Change your email address](/articles/account/change-your-email)
-- [Check my store credit balance](/articles/billing-payments/check-my-store-credit-balance)
-- [Contact Copperkettle Care](/articles/getting-started/contact-copperkettle-care)
+- [Create an account](/help/account/create-an-account)
+- [Change your email address](/help/account/change-your-email)
+- [Check my store credit balance](/help/billing-payments/check-my-store-credit-balance)
+- [Contact Copperkettle Care](/help/getting-started/contact-copperkettle-care)

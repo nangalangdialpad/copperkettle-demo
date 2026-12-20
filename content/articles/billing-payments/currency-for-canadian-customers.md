@@ -42,7 +42,7 @@ If the amount on your statement doesn't look right, compare it to the USD total 
 
 ## Related articles
 
-- [Shipping to Canada](/articles/orders-shipping/shipping-to-canada)
-- [Do you charge sales tax?](/articles/billing-payments/sales-tax)
-- [What payment methods does Copperkettle accept?](/articles/billing-payments/accepted-payment-methods)
-- [Where we ship](/articles/getting-started/where-we-ship)
+- [Shipping to Canada](/help/orders-shipping/shipping-to-canada)
+- [Do you charge sales tax?](/help/billing-payments/sales-tax)
+- [What payment methods does Copperkettle accept?](/help/billing-payments/accepted-payment-methods)
+- [Where we ship](/help/getting-started/where-we-ship)

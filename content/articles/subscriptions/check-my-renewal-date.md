@@ -44,7 +44,7 @@ You can move your next delivery later by skipping it or pausing your subscriptio
 
 ## Related articles
 
-- [Renewal dates and the change cutoff](/articles/subscriptions/renewal-dates-and-cutoff)
-- [Skip a delivery](/articles/subscriptions/skip-a-delivery)
-- [Pause your subscription](/articles/subscriptions/pause-your-subscription)
-- [Change your delivery frequency](/articles/subscriptions/change-delivery-frequency)
+- [Renewal dates and the change cutoff](/help/subscriptions/renewal-dates-and-cutoff)
+- [Skip a delivery](/help/subscriptions/skip-a-delivery)
+- [Pause your subscription](/help/subscriptions/pause-your-subscription)
+- [Change your delivery frequency](/help/subscriptions/change-delivery-frequency)

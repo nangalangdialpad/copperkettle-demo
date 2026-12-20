@@ -42,7 +42,7 @@ Gift subscriptions are prepaid and don't auto-renew, so they don't create surpri
 
 ## Related articles
 
-- [Cancel your subscription](/articles/subscriptions/cancel-your-subscription)
-- [Renewal dates and cutoff](/articles/subscriptions/renewal-dates-and-cutoff)
-- [Where is my refund?](/articles/returns-refunds/where-is-my-refund)
-- [Pause your subscription](/articles/subscriptions/pause-your-subscription)
+- [Cancel your subscription](/help/subscriptions/cancel-your-subscription)
+- [Renewal dates and cutoff](/help/subscriptions/renewal-dates-and-cutoff)
+- [Where is my refund?](/help/returns-refunds/where-is-my-refund)
+- [Pause your subscription](/help/subscriptions/pause-your-subscription)

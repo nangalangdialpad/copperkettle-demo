@@ -45,7 +45,7 @@ If you change your mind, go back to **My Account > Subscriptions > Manage** and 
 
 ## Related articles
 
-- [Pause your subscription](/articles/subscriptions/pause-your-subscription)
-- [Renewal dates and the change cutoff](/articles/subscriptions/renewal-dates-and-cutoff)
-- [Change your delivery frequency](/articles/subscriptions/change-delivery-frequency)
-- [Cancel your subscription](/articles/subscriptions/cancel-your-subscription)
+- [Pause your subscription](/help/subscriptions/pause-your-subscription)
+- [Renewal dates and the change cutoff](/help/subscriptions/renewal-dates-and-cutoff)
+- [Change your delivery frequency](/help/subscriptions/change-delivery-frequency)
+- [Cancel your subscription](/help/subscriptions/cancel-your-subscription)

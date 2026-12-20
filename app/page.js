@@ -20,7 +20,7 @@ export default function Home() {
       </section>
       <section className="split-band">
         <div><h2>Subscriptions from {money(PLANS.Starter.price)}</h2><p>Starter, Explorer or Roaster&apos;s Choice. Free shipping in the US.</p><Link href="/plans">Compare plans →</Link></div>
-        <div><h2>Copper Club</h2><p>$59 a year: free shipping on shop orders, 10% off gear, early access and unlimited skips.</p><Link href="/articles/copper-club/what-is-copper-club">Learn more →</Link></div>
+        <div><h2>Copper Club</h2><p>$59 a year: free shipping on shop orders, 10% off gear, early access and unlimited skips.</p><Link href="/help/copper-club/what-is-copper-club">Learn more →</Link></div>
         <div><h2>Need help?</h2><p>Over 100 answers in our Help Center, or chat with Kettle, our assistant.</p><Link href="/help">Visit the Help Center →</Link></div>
       </section>
     </>

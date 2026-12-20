@@ -20,7 +20,7 @@ export default async function Plans({ searchParams }) {
             <p className="muted small">{name === "Starter" ? "You choose the coffee." : name === "Explorer" ? "You choose one, our roaster picks the other." : "Our roaster picks all three, including the Limited Release."}</p></div>
         ))}
       </div>
-      <p className="muted">Free US shipping on subscriptions ($6 per delivery to Canada). Skip, pause or cancel anytime before the cutoff. <Link href="/articles/subscriptions/renewal-dates-and-cutoff">How renewals work</Link></p>
+      <p className="muted">Free US shipping on subscriptions ($6 per delivery to Canada). Skip, pause or cancel anytime before the cutoff. <Link href="/help/subscriptions/renewal-dates-and-cutoff">How renewals work</Link></p>
       <div className="panel">
         <h2>Start a subscription (demo)</h2>
         {me ? (

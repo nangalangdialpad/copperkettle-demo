@@ -42,6 +42,6 @@ Freezing is a good backup, but the best approach is to get coffee as often as yo
 
 ## Related articles
 
-- [When is my coffee roasted, and how long does it stay fresh?](/articles/getting-started/roast-days-and-freshness)
-- [Skip a delivery](/articles/subscriptions/skip-a-delivery)
-- [Change your delivery frequency](/articles/subscriptions/change-delivery-frequency)
+- [When is my coffee roasted, and how long does it stay fresh?](/help/getting-started/roast-days-and-freshness)
+- [Skip a delivery](/help/subscriptions/skip-a-delivery)
+- [Change your delivery frequency](/help/subscriptions/change-delivery-frequency)

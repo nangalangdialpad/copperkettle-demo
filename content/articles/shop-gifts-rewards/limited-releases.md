@@ -39,7 +39,7 @@ Make sure marketing emails are turned on in **My Account > Communication prefere
 
 ## Related articles
 
-- [Early access to Limited Releases](/articles/copper-club/copper-club-early-access)
-- [What is Roaster's Choice?](/articles/subscriptions/what-is-roasters-choice)
-- [The Love It Guarantee](/articles/returns-refunds/love-it-guarantee)
-- [Choosing your coffee](/articles/getting-started/choosing-your-coffee)
+- [Early access to Limited Releases](/help/copper-club/copper-club-early-access)
+- [What is Roaster's Choice?](/help/subscriptions/what-is-roasters-choice)
+- [The Love It Guarantee](/help/returns-refunds/love-it-guarantee)
+- [Choosing your coffee](/help/getting-started/choosing-your-coffee)

@@ -39,7 +39,7 @@ If your balance looks wrong after checking your history, contact Copperkettle Ca
 
 ## Related articles
 
-- [How does store credit work?](/articles/billing-payments/store-credit)
-- [Check my Beans balance](/articles/shop-gifts-rewards/check-my-beans-balance)
-- [Merge duplicate accounts](/articles/account/merge-duplicate-accounts)
-- [Where is my refund?](/articles/returns-refunds/where-is-my-refund)
+- [How does store credit work?](/help/billing-payments/store-credit)
+- [Check my Beans balance](/help/shop-gifts-rewards/check-my-beans-balance)
+- [Merge duplicate accounts](/help/account/merge-duplicate-accounts)
+- [Where is my refund?](/help/returns-refunds/where-is-my-refund)

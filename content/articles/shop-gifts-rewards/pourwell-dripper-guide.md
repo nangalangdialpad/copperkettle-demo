@@ -42,6 +42,6 @@ Rinse the dripper with warm water after each use. Ceramic can chip if dropped, s
 
 ## Related articles
 
-- [Gear catalog](/articles/shop-gifts-rewards/gear-catalog)
-- [Brewing guide: pour-over](/articles/getting-started/brewing-guide-pour-over)
-- [Setting up your Burrline Hand Grinder](/articles/shop-gifts-rewards/burrline-grinder-setup)
+- [Gear catalog](/help/shop-gifts-rewards/gear-catalog)
+- [Brewing guide: pour-over](/help/getting-started/brewing-guide-pour-over)
+- [Setting up your Burrline Hand Grinder](/help/shop-gifts-rewards/burrline-grinder-setup)

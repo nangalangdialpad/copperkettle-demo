@@ -42,7 +42,7 @@ You can see your referral status and store credit balance in My Account. Kettle,
 
 ## Related articles
 
-- [Store credit](/articles/billing-payments/store-credit)
-- [Check my store credit balance](/articles/billing-payments/check-my-store-credit-balance)
-- [Beans rewards](/articles/shop-gifts-rewards/beans-rewards)
-- [Start a subscription](/articles/subscriptions/start-a-subscription)
+- [Store credit](/help/billing-payments/store-credit)
+- [Check my store credit balance](/help/billing-payments/check-my-store-credit-balance)
+- [Beans rewards](/help/shop-gifts-rewards/beans-rewards)
+- [Start a subscription](/help/subscriptions/start-a-subscription)

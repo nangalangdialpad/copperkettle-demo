@@ -45,7 +45,7 @@ Check your spam folder, make sure the new address is spelled correctly, and requ
 
 ## Related articles
 
-- [Update your name or phone number](/articles/account/update-name-or-phone)
-- [Merge duplicate accounts](/articles/account/merge-duplicate-accounts)
-- [Sign-in options](/articles/account/sign-in-options)
-- [Communication preferences](/articles/account/communication-preferences)
+- [Update your name or phone number](/help/account/update-name-or-phone)
+- [Merge duplicate accounts](/help/account/merge-duplicate-accounts)
+- [Sign-in options](/help/account/sign-in-options)
+- [Communication preferences](/help/account/communication-preferences)

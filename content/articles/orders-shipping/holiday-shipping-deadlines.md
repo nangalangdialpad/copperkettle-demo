@@ -39,7 +39,7 @@ US Express can't be delivered to PO boxes. If you're cutting it close and need E
 
 ## Related articles
 
-- [Delivery times](/articles/orders-shipping/delivery-times)
-- [Shipping options and rates](/articles/orders-shipping/shipping-options-and-rates)
-- [Skip a delivery](/articles/subscriptions/skip-a-delivery)
-- [Roast days and freshness](/articles/getting-started/roast-days-and-freshness)
+- [Delivery times](/help/orders-shipping/delivery-times)
+- [Shipping options and rates](/help/orders-shipping/shipping-options-and-rates)
+- [Skip a delivery](/help/subscriptions/skip-a-delivery)
+- [Roast days and freshness](/help/getting-started/roast-days-and-freshness)

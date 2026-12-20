@@ -40,7 +40,7 @@ To see whether a refund has been issued for your order, go to **My Account > Ord
 
 ## Related articles
 
-- [Where is my refund?](/articles/returns-refunds/where-is-my-refund)
-- [Refund to a gift card or store credit](/articles/returns-refunds/refund-to-gift-card-or-store-credit)
-- [Love It Guarantee](/articles/returns-refunds/love-it-guarantee)
-- [Return gear](/articles/returns-refunds/return-gear)
+- [Where is my refund?](/help/returns-refunds/where-is-my-refund)
+- [Refund to a gift card or store credit](/help/returns-refunds/refund-to-gift-card-or-store-credit)
+- [Love It Guarantee](/help/returns-refunds/love-it-guarantee)
+- [Return gear](/help/returns-refunds/return-gear)

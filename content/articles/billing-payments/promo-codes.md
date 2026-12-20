@@ -48,7 +48,7 @@ If you placed an order and forgot to apply a valid code, contact Copperkettle Ca
 
 ## Related articles
 
-- [How does store credit work?](/articles/billing-payments/store-credit)
-- [Refer a friend](/articles/shop-gifts-rewards/refer-a-friend)
-- [Beans rewards](/articles/shop-gifts-rewards/beans-rewards)
-- [Gift cards](/articles/shop-gifts-rewards/gift-cards)
+- [How does store credit work?](/help/billing-payments/store-credit)
+- [Refer a friend](/help/shop-gifts-rewards/refer-a-friend)
+- [Beans rewards](/help/shop-gifts-rewards/beans-rewards)
+- [Gift cards](/help/shop-gifts-rewards/gift-cards)

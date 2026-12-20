@@ -44,6 +44,6 @@ Pre-ground coffee for other methods, such as espresso or drip, is too fine for a
 
 ## Related articles
 
-- [Choosing a grind](/articles/getting-started/choosing-a-grind)
-- [Change the grind for your subscription](/articles/subscriptions/change-grind-for-subscription)
-- [How to brew pour-over coffee](/articles/getting-started/brewing-guide-pour-over)
+- [Choosing a grind](/help/getting-started/choosing-a-grind)
+- [Change the grind for your subscription](/help/subscriptions/change-grind-for-subscription)
+- [How to brew pour-over coffee](/help/getting-started/brewing-guide-pour-over)

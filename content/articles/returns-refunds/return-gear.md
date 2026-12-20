@@ -34,7 +34,7 @@ Once the item arrives and we've checked it, we refund the item price to your ori
 
 ## Return shipping costs
 
-For change-of-mind returns, you pay the cost of sending the item back. If the item is faulty or arrived damaged, we cover the return. See [Return shipping costs](/articles/returns-refunds/return-shipping-costs).
+For change-of-mind returns, you pay the cost of sending the item back. If the item is faulty or arrived damaged, we cover the return. See [Return shipping costs](/help/returns-refunds/return-shipping-costs).
 
 ## Used, faulty or damaged gear
 
@@ -48,7 +48,7 @@ For coffee you don't love, use the Love It Guarantee instead. There's no need to
 
 ## Related articles
 
-- [Return shipping costs](/articles/returns-refunds/return-shipping-costs)
-- [Gear warranty](/articles/returns-refunds/gear-warranty)
-- [Non-returnable items](/articles/returns-refunds/non-returnable-items)
-- [Refund timelines](/articles/returns-refunds/refund-timelines)
+- [Return shipping costs](/help/returns-refunds/return-shipping-costs)
+- [Gear warranty](/help/returns-refunds/gear-warranty)
+- [Non-returnable items](/help/returns-refunds/non-returnable-items)
+- [Refund timelines](/help/returns-refunds/refund-timelines)

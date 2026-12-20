@@ -49,7 +49,7 @@ Kettle, our chat assistant, can answer questions about setting up your account. 
 
 ## Related articles
 
-- [Sign-in options](/articles/account/sign-in-options)
-- [Two-step verification](/articles/account/two-step-verification)
-- [Merge duplicate accounts](/articles/account/merge-duplicate-accounts)
-- [Start a subscription](/articles/subscriptions/start-a-subscription)
+- [Sign-in options](/help/account/sign-in-options)
+- [Two-step verification](/help/account/two-step-verification)
+- [Merge duplicate accounts](/help/account/merge-duplicate-accounts)
+- [Start a subscription](/help/subscriptions/start-a-subscription)

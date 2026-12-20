@@ -38,7 +38,7 @@ A missing item doesn't count against your Love It Guarantee.
 
 ## If the whole parcel is missing
 
-If tracking shows Delivered but you never received the parcel, see [Order says delivered but is missing](/articles/orders-shipping/order-says-delivered-but-missing).
+If tracking shows Delivered but you never received the parcel, see [Order says delivered but is missing](/help/orders-shipping/order-says-delivered-but-missing).
 
 ## Response times
 
@@ -46,7 +46,7 @@ Copperkettle Care replies Monday to Friday, 8:00 am to 6:00 pm Pacific Time, usu
 
 ## Related articles
 
-- [Wrong item received](/articles/returns-refunds/wrong-item-received)
-- [Damaged order](/articles/orders-shipping/damaged-order)
-- [Combining orders](/articles/orders-shipping/combining-orders)
-- [Order says delivered but is missing](/articles/orders-shipping/order-says-delivered-but-missing)
+- [Wrong item received](/help/returns-refunds/wrong-item-received)
+- [Damaged order](/help/orders-shipping/damaged-order)
+- [Combining orders](/help/orders-shipping/combining-orders)
+- [Order says delivered but is missing](/help/orders-shipping/order-says-delivered-but-missing)

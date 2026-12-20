@@ -46,6 +46,6 @@ Si vous êtes au Canada, aucuns frais supplémentaires ne s'appliquent à l'annu
 
 ## Articles connexes
 
-- [Suivre ma commande](/articles/multilingual/suivre-ma-commande)
-- [Cancel your subscription](/articles/subscriptions/cancel-your-subscription)
-- [Pause your subscription](/articles/subscriptions/pause-your-subscription)
+- [Suivre ma commande](/help/multilingual/suivre-ma-commande)
+- [Cancel your subscription](/help/subscriptions/cancel-your-subscription)
+- [Pause your subscription](/help/subscriptions/pause-your-subscription)

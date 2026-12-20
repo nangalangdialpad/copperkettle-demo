@@ -37,7 +37,7 @@ Customers in Canada follow the same rules. For change-of-mind returns, you pay t
 
 ## Related articles
 
-- [Return gear](/articles/returns-refunds/return-gear)
-- [Gear warranty](/articles/returns-refunds/gear-warranty)
-- [Wrong item received](/articles/returns-refunds/wrong-item-received)
-- [Non-returnable items](/articles/returns-refunds/non-returnable-items)
+- [Return gear](/help/returns-refunds/return-gear)
+- [Gear warranty](/help/returns-refunds/gear-warranty)
+- [Wrong item received](/help/returns-refunds/wrong-item-received)
+- [Non-returnable items](/help/returns-refunds/non-returnable-items)

@@ -50,7 +50,7 @@ Your current store credit balance is shown in **My Account > Store credit**. Ket
 
 ## Related articles
 
-- [Gift cards](/articles/shop-gifts-rewards/gift-cards)
-- [Store credit](/articles/billing-payments/store-credit)
-- [Check your store credit balance](/articles/billing-payments/check-my-store-credit-balance)
-- [Promo codes](/articles/billing-payments/promo-codes)
+- [Gift cards](/help/shop-gifts-rewards/gift-cards)
+- [Store credit](/help/billing-payments/store-credit)
+- [Check your store credit balance](/help/billing-payments/check-my-store-credit-balance)
+- [Promo codes](/help/billing-payments/promo-codes)

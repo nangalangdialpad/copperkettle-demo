@@ -47,7 +47,7 @@ Si votre colis n'est pas arrivé, signalez-le dans les 14 jours suivant la date 
 
 ## Articles connexes
 
-- [Annuler mon abonnement](/articles/multilingual/annuler-mon-abonnement)
-- [Track my order](/articles/orders-shipping/track-my-order)
-- [Order statuses explained](/articles/orders-shipping/order-statuses-explained)
-- [Delivery times](/articles/orders-shipping/delivery-times)
+- [Annuler mon abonnement](/help/multilingual/annuler-mon-abonnement)
+- [Track my order](/help/orders-shipping/track-my-order)
+- [Order statuses explained](/help/orders-shipping/order-statuses-explained)
+- [Delivery times](/help/orders-shipping/delivery-times)

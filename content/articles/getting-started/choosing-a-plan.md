@@ -39,7 +39,7 @@ You are never locked in. You can change your plan or frequency in My Account at 
 
 ## Related articles
 
-- [Choosing your coffee](/articles/getting-started/choosing-your-coffee)
-- [What is Roaster's Choice?](/articles/subscriptions/what-is-roasters-choice)
-- [Change your subscription plan](/articles/subscriptions/change-plan)
-- [Start a subscription](/articles/subscriptions/start-a-subscription)
+- [Choosing your coffee](/help/getting-started/choosing-your-coffee)
+- [What is Roaster's Choice?](/help/subscriptions/what-is-roasters-choice)
+- [Change your subscription plan](/help/subscriptions/change-plan)
+- [Start a subscription](/help/subscriptions/start-a-subscription)

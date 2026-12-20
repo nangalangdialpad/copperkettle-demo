@@ -42,9 +42,9 @@ Look for the copper badge in My Account. Your membership details, renewal date a
 
 ## Related articles
 
-- [Copper Club free shipping](/articles/copper-club/copper-club-free-shipping)
-- [Unlimited skips for Copper Club members](/articles/copper-club/copper-club-unlimited-skips)
-- [How to use your Roaster Swap](/articles/copper-club/roaster-swap)
-- [Early access to Limited Releases](/articles/copper-club/copper-club-early-access)
-- [Priority support for members](/articles/copper-club/copper-club-priority-support)
-- [Your Copper Club birthday bag](/articles/copper-club/copper-club-birthday-bag)
+- [Copper Club free shipping](/help/copper-club/copper-club-free-shipping)
+- [Unlimited skips for Copper Club members](/help/copper-club/copper-club-unlimited-skips)
+- [How to use your Roaster Swap](/help/copper-club/roaster-swap)
+- [Early access to Limited Releases](/help/copper-club/copper-club-early-access)
+- [Priority support for members](/help/copper-club/copper-club-priority-support)
+- [Your Copper Club birthday bag](/help/copper-club/copper-club-birthday-bag)

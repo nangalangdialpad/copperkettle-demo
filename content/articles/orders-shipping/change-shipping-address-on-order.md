@@ -35,7 +35,7 @@ We can't redirect the parcel from our side once it has moved past Placed. Some o
 
 ## Subscription addresses are different
 
-Changing the address on your subscription affects future deliveries. To change the address for your next subscription delivery, make the change before 11:59 pm Pacific Time on the day before your renewal date. See [Change your subscription address](/articles/subscriptions/change-subscription-address).
+Changing the address on your subscription affects future deliveries. To change the address for your next subscription delivery, make the change before 11:59 pm Pacific Time on the day before your renewal date. See [Change your subscription address](/help/subscriptions/change-subscription-address).
 
 ## Updating your saved addresses
 
@@ -43,6 +43,6 @@ To make sure future orders go to the right place, update your saved addresses un
 
 ## Related articles
 
-- [Order statuses explained](/articles/orders-shipping/order-statuses-explained)
-- [Cancel a shop order](/articles/orders-shipping/cancel-a-shop-order)
-- [PO boxes and apartments](/articles/orders-shipping/po-boxes-and-apartments)
+- [Order statuses explained](/help/orders-shipping/order-statuses-explained)
+- [Cancel a shop order](/help/orders-shipping/cancel-a-shop-order)
+- [PO boxes and apartments](/help/orders-shipping/po-boxes-and-apartments)

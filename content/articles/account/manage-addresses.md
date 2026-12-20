@@ -54,7 +54,7 @@ PO boxes can be used for Standard shipping but not for US Express shipping.
 
 ## Related articles
 
-- [Change your subscription address](/articles/subscriptions/change-subscription-address)
-- [Change the shipping address on an order](/articles/orders-shipping/change-shipping-address-on-order)
-- [PO boxes and apartments](/articles/orders-shipping/po-boxes-and-apartments)
-- [Where we ship](/articles/getting-started/where-we-ship)
+- [Change your subscription address](/help/subscriptions/change-subscription-address)
+- [Change the shipping address on an order](/help/orders-shipping/change-shipping-address-on-order)
+- [PO boxes and apartments](/help/orders-shipping/po-boxes-and-apartments)
+- [Where we ship](/help/getting-started/where-we-ship)

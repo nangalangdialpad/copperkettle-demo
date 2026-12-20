@@ -42,6 +42,6 @@ Your address book is in **My Account > Addresses**. Changing a saved address the
 
 ## Related articles
 
-- [Where does Copperkettle ship?](/articles/getting-started/where-we-ship)
-- [Renewal dates and the change cutoff](/articles/subscriptions/renewal-dates-and-cutoff)
-- [Pause your subscription](/articles/subscriptions/pause-your-subscription)
+- [Where does Copperkettle ship?](/help/getting-started/where-we-ship)
+- [Renewal dates and the change cutoff](/help/subscriptions/renewal-dates-and-cutoff)
+- [Pause your subscription](/help/subscriptions/pause-your-subscription)

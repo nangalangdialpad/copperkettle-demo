@@ -51,7 +51,7 @@ Ask Kettle, our chat assistant, or contact Copperkettle Care at care@copperkettl
 
 ## Related articles
 
-- [Manage your addresses](/articles/account/manage-addresses)
-- [Change your email address](/articles/account/change-your-email)
-- [Invoices and receipts](/articles/billing-payments/invoices-and-receipts)
-- [Privacy and your data](/articles/account/privacy-and-your-data)
+- [Manage your addresses](/help/account/manage-addresses)
+- [Change your email address](/help/account/change-your-email)
+- [Invoices and receipts](/help/billing-payments/invoices-and-receipts)
+- [Privacy and your data](/help/account/privacy-and-your-data)

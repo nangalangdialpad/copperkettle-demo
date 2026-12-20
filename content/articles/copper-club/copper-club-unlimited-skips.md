@@ -38,7 +38,7 @@ Your renewal date and upcoming deliveries are shown in **My Account > Subscripti
 
 ## Related articles
 
-- [Skip a delivery](/articles/subscriptions/skip-a-delivery)
-- [Pause your subscription](/articles/subscriptions/pause-your-subscription)
-- [Renewal dates and the change cutoff](/articles/subscriptions/renewal-dates-and-cutoff)
-- [Copper Club perks explained](/articles/copper-club/copper-club-perks)
+- [Skip a delivery](/help/subscriptions/skip-a-delivery)
+- [Pause your subscription](/help/subscriptions/pause-your-subscription)
+- [Renewal dates and the change cutoff](/help/subscriptions/renewal-dates-and-cutoff)
+- [Copper Club perks explained](/help/copper-club/copper-club-perks)

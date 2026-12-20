@@ -15,7 +15,7 @@ If anything in your order arrives damaged, send us a photo within 14 days of del
 - Gear that arrives cracked, broken or dented, such as a chipped Pourwell Ceramic Dripper
 - A crushed parcel where the contents were affected
 
-If your Copperkettle Gooseneck Kettle arrives fine but later stops working, that's covered by its 1-year warranty instead. See [Gear warranty](/articles/returns-refunds/gear-warranty).
+If your Copperkettle Gooseneck Kettle arrives fine but later stops working, that's covered by its 1-year warranty instead. See [Gear warranty](/help/returns-refunds/gear-warranty).
 
 ## How to report damage
 
@@ -42,7 +42,7 @@ Copperkettle Care replies Monday to Friday, 8:00 am to 6:00 pm Pacific Time, usu
 
 ## Related articles
 
-- [Order says delivered but is missing](/articles/orders-shipping/order-says-delivered-but-missing)
-- [Wrong item received](/articles/returns-refunds/wrong-item-received)
-- [Gear warranty](/articles/returns-refunds/gear-warranty)
-- [Love It Guarantee](/articles/returns-refunds/love-it-guarantee)
+- [Order says delivered but is missing](/help/orders-shipping/order-says-delivered-but-missing)
+- [Wrong item received](/help/returns-refunds/wrong-item-received)
+- [Gear warranty](/help/returns-refunds/gear-warranty)
+- [Love It Guarantee](/help/returns-refunds/love-it-guarantee)

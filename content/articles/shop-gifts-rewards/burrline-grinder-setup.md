@@ -53,7 +53,7 @@ If your grinder arrived damaged, report it within 14 days of delivery with a pho
 
 ## Related articles
 
-- [Gear catalog](/articles/shop-gifts-rewards/gear-catalog)
-- [Choosing a grind](/articles/getting-started/choosing-a-grind)
-- [Pourwell Dripper brewing guide](/articles/shop-gifts-rewards/pourwell-dripper-guide)
-- [Damaged order](/articles/orders-shipping/damaged-order)
+- [Gear catalog](/help/shop-gifts-rewards/gear-catalog)
+- [Choosing a grind](/help/getting-started/choosing-a-grind)
+- [Pourwell Dripper brewing guide](/help/shop-gifts-rewards/pourwell-dripper-guide)
+- [Damaged order](/help/orders-shipping/damaged-order)

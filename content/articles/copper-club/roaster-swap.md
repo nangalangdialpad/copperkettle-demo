@@ -43,6 +43,6 @@ If the coffee you didn't love was too bright, try a medium roast like Harbor Mor
 
 ## Related articles
 
-- [Copper Club perks explained](/articles/copper-club/copper-club-perks)
-- [The Love It Guarantee](/articles/returns-refunds/love-it-guarantee)
-- [Choosing your coffee](/articles/getting-started/choosing-your-coffee)
+- [Copper Club perks explained](/help/copper-club/copper-club-perks)
+- [The Love It Guarantee](/help/returns-refunds/love-it-guarantee)
+- [Choosing your coffee](/help/getting-started/choosing-your-coffee)

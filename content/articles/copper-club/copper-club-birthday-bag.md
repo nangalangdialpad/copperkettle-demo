@@ -36,6 +36,6 @@ First, check that your birthday is saved in My Account and that your Copper Club
 
 ## Related articles
 
-- [Copper Club perks explained](/articles/copper-club/copper-club-perks)
-- [Manage your addresses](/articles/account/manage-addresses)
-- [Choosing a grind](/articles/getting-started/choosing-a-grind)
+- [Copper Club perks explained](/help/copper-club/copper-club-perks)
+- [Manage your addresses](/help/account/manage-addresses)
+- [Choosing a grind](/help/getting-started/choosing-a-grind)

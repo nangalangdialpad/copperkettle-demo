@@ -69,6 +69,6 @@ Kettle, our chat assistant, is available on the website at any time and can look
 
 ## Related articles
 
-- [How do I start a subscription?](/articles/subscriptions/start-a-subscription)
-- [Renewal dates and the change cutoff](/articles/subscriptions/renewal-dates-and-cutoff)
-- [How do I contact Copperkettle Care?](/articles/getting-started/contact-copperkettle-care)
+- [How do I start a subscription?](/help/subscriptions/start-a-subscription)
+- [Renewal dates and the change cutoff](/help/subscriptions/renewal-dates-and-cutoff)
+- [How do I contact Copperkettle Care?](/help/getting-started/contact-copperkettle-care)

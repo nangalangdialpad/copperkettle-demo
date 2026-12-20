@@ -45,6 +45,6 @@ You can find a full breakdown on your receipt in My Account > Orders. If somethi
 
 ## Related articles
 
-- [Invoices and receipts](/articles/billing-payments/invoices-and-receipts)
-- [Currency for Canadian customers](/articles/billing-payments/currency-for-canadian-customers)
-- [Shipping to Canada](/articles/orders-shipping/shipping-to-canada)
+- [Invoices and receipts](/help/billing-payments/invoices-and-receipts)
+- [Currency for Canadian customers](/help/billing-payments/currency-for-canadian-customers)
+- [Shipping to Canada](/help/orders-shipping/shipping-to-canada)

@@ -47,7 +47,7 @@ If you only want to adjust a single delivery, it may be simpler to **skip** a de
 
 ## Related articles
 
-- [Skip a delivery](/articles/subscriptions/skip-a-delivery)
-- [Pause your subscription](/articles/subscriptions/pause-your-subscription)
-- [Change your subscription plan](/articles/subscriptions/change-plan)
-- [How to check your renewal date](/articles/subscriptions/check-my-renewal-date)
+- [Skip a delivery](/help/subscriptions/skip-a-delivery)
+- [Pause your subscription](/help/subscriptions/pause-your-subscription)
+- [Change your subscription plan](/help/subscriptions/change-plan)
+- [How to check your renewal date](/help/subscriptions/check-my-renewal-date)

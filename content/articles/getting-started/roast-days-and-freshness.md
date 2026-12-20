@@ -39,7 +39,7 @@ If coffee is going stale before you finish it, try a longer delivery frequency o
 
 ## Related articles
 
-- [Storing your coffee](/articles/getting-started/storing-your-coffee)
-- [What to expect from your first delivery](/articles/getting-started/your-first-delivery)
-- [Change your delivery frequency](/articles/subscriptions/change-delivery-frequency)
-- [Choosing a grind](/articles/getting-started/choosing-a-grind)
+- [Storing your coffee](/help/getting-started/storing-your-coffee)
+- [What to expect from your first delivery](/help/getting-started/your-first-delivery)
+- [Change your delivery frequency](/help/subscriptions/change-delivery-frequency)
+- [Choosing a grind](/help/getting-started/choosing-a-grind)

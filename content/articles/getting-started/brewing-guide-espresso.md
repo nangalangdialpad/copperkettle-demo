@@ -45,6 +45,6 @@ Very fresh coffee can be hard to dial in during the first few days after roastin
 
 ## Related articles
 
-- [Choosing a grind](/articles/getting-started/choosing-a-grind)
-- [Which Copperkettle coffee is right for me?](/articles/getting-started/choosing-your-coffee)
-- [When is my coffee roasted, and how long does it stay fresh?](/articles/getting-started/roast-days-and-freshness)
+- [Choosing a grind](/help/getting-started/choosing-a-grind)
+- [Which Copperkettle coffee is right for me?](/help/getting-started/choosing-your-coffee)
+- [When is my coffee roasted, and how long does it stay fresh?](/help/getting-started/roast-days-and-freshness)

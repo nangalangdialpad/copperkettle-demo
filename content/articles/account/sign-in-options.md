@@ -45,7 +45,7 @@ You'll stay signed in on your device until you sign out. On shared or public com
 
 ## Related articles
 
-- [Reset your password](/articles/account/reset-your-password)
-- [Two-step verification](/articles/account/two-step-verification)
-- [My account is locked](/articles/account/account-locked)
-- [Change your email address](/articles/account/change-your-email)
+- [Reset your password](/help/account/reset-your-password)
+- [Two-step verification](/help/account/two-step-verification)
+- [My account is locked](/help/account/account-locked)
+- [Change your email address](/help/account/change-your-email)

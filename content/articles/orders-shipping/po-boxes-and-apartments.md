@@ -29,7 +29,7 @@ You can add or edit addresses under **My Account > Addresses**. For an existing 
 
 ## If a parcel goes missing in a shared building
 
-Check with reception, your mailroom or parcel lockers first. If you still can't find it, let us know within 14 days of the delivery date and we'll help. See [Order says delivered but is missing](/articles/orders-shipping/order-says-delivered-but-missing).
+Check with reception, your mailroom or parcel lockers first. If you still can't find it, let us know within 14 days of the delivery date and we'll help. See [Order says delivered but is missing](/help/orders-shipping/order-says-delivered-but-missing).
 
 ## Where we deliver
 
@@ -37,7 +37,7 @@ We ship to the United States and Canada only, including PO boxes in both countri
 
 ## Related articles
 
-- [Shipping options and rates](/articles/orders-shipping/shipping-options-and-rates)
-- [Change the shipping address on an order](/articles/orders-shipping/change-shipping-address-on-order)
-- [Change your subscription address](/articles/subscriptions/change-subscription-address)
-- [Order says delivered but is missing](/articles/orders-shipping/order-says-delivered-but-missing)
+- [Shipping options and rates](/help/orders-shipping/shipping-options-and-rates)
+- [Change the shipping address on an order](/help/orders-shipping/change-shipping-address-on-order)
+- [Change your subscription address](/help/subscriptions/change-subscription-address)
+- [Order says delivered but is missing](/help/orders-shipping/order-says-delivered-but-missing)

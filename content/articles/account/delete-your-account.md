@@ -45,7 +45,7 @@ If you can't access your account, email Copperkettle Care at care@copperkettle.e
 
 ## Related articles
 
-- [Privacy and your data](/articles/account/privacy-and-your-data)
-- [Cancel your subscription](/articles/subscriptions/cancel-your-subscription)
-- [Pause your subscription](/articles/subscriptions/pause-your-subscription)
-- [Cancel Copper Club](/articles/copper-club/cancel-copper-club)
+- [Privacy and your data](/help/account/privacy-and-your-data)
+- [Cancel your subscription](/help/subscriptions/cancel-your-subscription)
+- [Pause your subscription](/help/subscriptions/pause-your-subscription)
+- [Cancel Copper Club](/help/copper-club/cancel-copper-club)

@@ -44,6 +44,6 @@ If you still can't sign in after 30 minutes, contact Copperkettle Care at care@c
 
 ## Related articles
 
-- [Reset your password](/articles/account/reset-your-password)
-- [Sign-in options](/articles/account/sign-in-options)
-- [Two-step verification](/articles/account/two-step-verification)
+- [Reset your password](/help/account/reset-your-password)
+- [Sign-in options](/help/account/sign-in-options)
+- [Two-step verification](/help/account/two-step-verification)

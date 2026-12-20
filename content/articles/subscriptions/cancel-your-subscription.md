@@ -49,7 +49,7 @@ If you want to close your account completely, go to **My Account > Privacy > Del
 
 ## Related articles
 
-- [Pause your subscription](/articles/subscriptions/pause-your-subscription)
-- [Skip a delivery](/articles/subscriptions/skip-a-delivery)
-- [Renewal dates and the change cutoff](/articles/subscriptions/renewal-dates-and-cutoff)
-- [Change your subscription plan](/articles/subscriptions/change-plan)
+- [Pause your subscription](/help/subscriptions/pause-your-subscription)
+- [Skip a delivery](/help/subscriptions/skip-a-delivery)
+- [Renewal dates and the change cutoff](/help/subscriptions/renewal-dates-and-cutoff)
+- [Change your subscription plan](/help/subscriptions/change-plan)

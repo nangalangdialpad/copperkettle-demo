@@ -42,7 +42,7 @@ Chat with Kettle, our chat assistant, or email care@copperkettle.example with yo
 
 ## Related articles
 
-- [Return gear](/articles/returns-refunds/return-gear)
-- [Love It Guarantee](/articles/returns-refunds/love-it-guarantee)
-- [Refund to a gift card or store credit](/articles/returns-refunds/refund-to-gift-card-or-store-credit)
-- [Gear warranty](/articles/returns-refunds/gear-warranty)
+- [Return gear](/help/returns-refunds/return-gear)
+- [Love It Guarantee](/help/returns-refunds/love-it-guarantee)
+- [Refund to a gift card or store credit](/help/returns-refunds/refund-to-gift-card-or-store-credit)
+- [Gear warranty](/help/returns-refunds/gear-warranty)

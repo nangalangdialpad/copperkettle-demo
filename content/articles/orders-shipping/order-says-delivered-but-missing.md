@@ -36,7 +36,7 @@ Once we confirm the order is missing, we'll reship it free of charge. If an item
 
 ## Orders that never showed Delivered
 
-If tracking hasn't moved for several business days, or the expected delivery date has passed, the same 14-day window applies, counted from the expected delivery date. See [Track my order](/articles/orders-shipping/track-my-order).
+If tracking hasn't moved for several business days, or the expected delivery date has passed, the same 14-day window applies, counted from the expected delivery date. See [Track my order](/help/orders-shipping/track-my-order).
 
 ## Our hours
 
@@ -44,7 +44,7 @@ Copperkettle Care replies Monday to Friday, 8:00 am to 6:00 pm Pacific Time, and
 
 ## Related articles
 
-- [Track my order](/articles/orders-shipping/track-my-order)
-- [Damaged order](/articles/orders-shipping/damaged-order)
-- [Missing item in order](/articles/returns-refunds/missing-item-in-order)
-- [PO boxes and apartments](/articles/orders-shipping/po-boxes-and-apartments)
+- [Track my order](/help/orders-shipping/track-my-order)
+- [Damaged order](/help/orders-shipping/damaged-order)
+- [Missing item in order](/help/returns-refunds/missing-item-in-order)
+- [PO boxes and apartments](/help/orders-shipping/po-boxes-and-apartments)

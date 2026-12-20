@@ -46,7 +46,7 @@ The most common cause is the time on your phone being out of sync. Set your phon
 
 ## Related articles
 
-- [Sign-in options](/articles/account/sign-in-options)
-- [Reset your password](/articles/account/reset-your-password)
-- [My account is locked](/articles/account/account-locked)
-- [Privacy and your data](/articles/account/privacy-and-your-data)
+- [Sign-in options](/help/account/sign-in-options)
+- [Reset your password](/help/account/reset-your-password)
+- [My account is locked](/help/account/account-locked)
+- [Privacy and your data](/help/account/privacy-and-your-data)

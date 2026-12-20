@@ -45,7 +45,7 @@ You choose your shipping option at checkout, and the total is shown before you p
 
 ## Related articles
 
-- [Shipping to Canada](/articles/orders-shipping/shipping-to-canada)
-- [Delivery times](/articles/orders-shipping/delivery-times)
-- [PO boxes and apartments](/articles/orders-shipping/po-boxes-and-apartments)
-- [Place a shop order](/articles/orders-shipping/place-a-shop-order)
+- [Shipping to Canada](/help/orders-shipping/shipping-to-canada)
+- [Delivery times](/help/orders-shipping/delivery-times)
+- [PO boxes and apartments](/help/orders-shipping/po-boxes-and-apartments)
+- [Place a shop order](/help/orders-shipping/place-a-shop-order)

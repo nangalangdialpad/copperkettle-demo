@@ -43,6 +43,6 @@ We currently can't ship outside the US and Canada, and every order must be deliv
 
 ## Related articles
 
-- [What to expect from your first delivery](/articles/getting-started/your-first-delivery)
-- [When is my coffee roasted, and how long does it stay fresh?](/articles/getting-started/roast-days-and-freshness)
-- [Change the delivery address for your subscription](/articles/subscriptions/change-subscription-address)
+- [What to expect from your first delivery](/help/getting-started/your-first-delivery)
+- [When is my coffee roasted, and how long does it stay fresh?](/help/getting-started/roast-days-and-freshness)
+- [Change the delivery address for your subscription](/help/subscriptions/change-subscription-address)

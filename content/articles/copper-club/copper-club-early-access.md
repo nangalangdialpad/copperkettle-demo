@@ -34,7 +34,7 @@ The Roaster's Choice subscription plan includes the Limited Release in its deliv
 
 ## Related articles
 
-- [Limited Releases](/articles/shop-gifts-rewards/limited-releases)
-- [What is Roaster's Choice?](/articles/subscriptions/what-is-roasters-choice)
-- [Copper Club perks explained](/articles/copper-club/copper-club-perks)
-- [Communication preferences](/articles/account/communication-preferences)
+- [Limited Releases](/help/shop-gifts-rewards/limited-releases)
+- [What is Roaster's Choice?](/help/subscriptions/what-is-roasters-choice)
+- [Copper Club perks explained](/help/copper-club/copper-club-perks)
+- [Communication preferences](/help/account/communication-preferences)

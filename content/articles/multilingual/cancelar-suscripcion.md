@@ -46,6 +46,6 @@ Escribe a Copperkettle Care a care@copperkettle.example, de lunes a viernes, de 
 
 ## Artículos relacionados
 
-- [Cómo saltar una entrega](/articles/multilingual/como-saltar-una-entrega)
-- [Cancel your subscription](/articles/subscriptions/cancel-your-subscription)
-- [Pause your subscription](/articles/subscriptions/pause-your-subscription)
+- [Cómo saltar una entrega](/help/multilingual/como-saltar-una-entrega)
+- [Cancel your subscription](/help/subscriptions/cancel-your-subscription)
+- [Pause your subscription](/help/subscriptions/pause-your-subscription)

@@ -41,8 +41,8 @@ If you have more than one brewer at home, or you are not sure what you will use,
 
 ## Related articles
 
-- [Change the grind for your subscription](/articles/subscriptions/change-grind-for-subscription)
-- [Brewing guide: pour-over](/articles/getting-started/brewing-guide-pour-over)
-- [Brewing guide: French press](/articles/getting-started/brewing-guide-french-press)
-- [Brewing guide: espresso](/articles/getting-started/brewing-guide-espresso)
-- [Brewing guide: drip machine](/articles/getting-started/brewing-guide-drip-machine)
+- [Change the grind for your subscription](/help/subscriptions/change-grind-for-subscription)
+- [Brewing guide: pour-over](/help/getting-started/brewing-guide-pour-over)
+- [Brewing guide: French press](/help/getting-started/brewing-guide-french-press)
+- [Brewing guide: espresso](/help/getting-started/brewing-guide-espresso)
+- [Brewing guide: drip machine](/help/getting-started/brewing-guide-drip-machine)

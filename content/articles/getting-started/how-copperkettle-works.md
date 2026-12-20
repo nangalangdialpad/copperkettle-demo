@@ -44,7 +44,7 @@ Kettle, our chat assistant, is available on the site any time and can look up yo
 
 ## Related articles
 
-- [Which subscription plan should I choose?](/articles/getting-started/choosing-a-plan)
-- [Start a subscription](/articles/subscriptions/start-a-subscription)
-- [Roast days and freshness](/articles/getting-started/roast-days-and-freshness)
-- [Where does Copperkettle ship?](/articles/getting-started/where-we-ship)
+- [Which subscription plan should I choose?](/help/getting-started/choosing-a-plan)
+- [Start a subscription](/help/subscriptions/start-a-subscription)
+- [Roast days and freshness](/help/getting-started/roast-days-and-freshness)
+- [Where does Copperkettle ship?](/help/getting-started/where-we-ship)

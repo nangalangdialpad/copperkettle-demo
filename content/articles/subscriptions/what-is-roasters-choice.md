@@ -44,6 +44,6 @@ Our Love It Guarantee covers you: contact us within 30 days of delivery for a re
 
 ## Related articles
 
-- [Which subscription plan should I choose?](/articles/getting-started/choosing-a-plan)
-- [Change your subscription plan](/articles/subscriptions/change-plan)
-- [Which Copperkettle coffee is right for me?](/articles/getting-started/choosing-your-coffee)
+- [Which subscription plan should I choose?](/help/getting-started/choosing-a-plan)
+- [Change your subscription plan](/help/subscriptions/change-plan)
+- [Which Copperkettle coffee is right for me?](/help/getting-started/choosing-your-coffee)

@@ -25,7 +25,7 @@ Store credit is applied at checkout as a payment method. You can use it for shop
 
 ## Checking your balance
 
-You can see your store credit balance in **My Account**. Kettle, our chat assistant, can also look up your current balance for you. See [Check my store credit balance](/articles/billing-payments/check-my-store-credit-balance).
+You can see your store credit balance in **My Account**. Kettle, our chat assistant, can also look up your current balance for you. See [Check my store credit balance](/help/billing-payments/check-my-store-credit-balance).
 
 ## Can I get a gift card refunded?
 
@@ -43,7 +43,7 @@ Email care@copperkettle.example or chat with Kettle. Copperkettle Care replies M
 
 ## Related articles
 
-- [Refund timelines](/articles/returns-refunds/refund-timelines)
-- [Store credit](/articles/billing-payments/store-credit)
-- [Gift cards](/articles/shop-gifts-rewards/gift-cards)
-- [Non-returnable items](/articles/returns-refunds/non-returnable-items)
+- [Refund timelines](/help/returns-refunds/refund-timelines)
+- [Store credit](/help/billing-payments/store-credit)
+- [Gift cards](/help/shop-gifts-rewards/gift-cards)
+- [Non-returnable items](/help/returns-refunds/non-returnable-items)

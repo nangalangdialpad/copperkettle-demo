@@ -19,7 +19,7 @@ export default async function ArticlePage({ params }) {
   const cat = getCategory(category);
   return (
     <article lang={a.lang} className="article">
-      <p className="crumbs"><Link href="/help">Help Center</Link> › <Link href={`/articles/${category}`}>{cat.name}</Link></p>
+      <p className="crumbs"><Link href="/help">Help Center</Link> › <Link href={`/help/${category}`}>{cat.name}</Link></p>
       <h1>{a.title}</h1>
       <p className="meta">
         {a.audience === "copper-club" && <span className="badge">For Copper Club members</span>}

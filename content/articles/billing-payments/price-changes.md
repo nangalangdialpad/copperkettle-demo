@@ -46,7 +46,7 @@ Ask Kettle, our chat assistant, or contact Copperkettle Care at care@copperkettl
 
 ## Related articles
 
-- [Change your plan](/articles/subscriptions/change-plan)
-- [Cancel your subscription](/articles/subscriptions/cancel-your-subscription)
-- [When am I charged?](/articles/billing-payments/when-am-i-charged)
-- [Communication preferences](/articles/account/communication-preferences)
+- [Change your plan](/help/subscriptions/change-plan)
+- [Cancel your subscription](/help/subscriptions/cancel-your-subscription)
+- [When am I charged?](/help/billing-payments/when-am-i-charged)
+- [Communication preferences](/help/account/communication-preferences)

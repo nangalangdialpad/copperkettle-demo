@@ -52,7 +52,7 @@ After 5 failed sign-in attempts in a row, your account is locked for 30 minutes.
 
 ## Related articles
 
-- [Sign-in options](/articles/account/sign-in-options)
-- [My account is locked](/articles/account/account-locked)
-- [Two-step verification](/articles/account/two-step-verification)
-- [Change your email address](/articles/account/change-your-email)
+- [Sign-in options](/help/account/sign-in-options)
+- [My account is locked](/help/account/account-locked)
+- [Two-step verification](/help/account/two-step-verification)
+- [Change your email address](/help/account/change-your-email)

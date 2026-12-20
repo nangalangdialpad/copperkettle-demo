@@ -43,7 +43,7 @@ If the recipient doesn't love a coffee, the Love It Guarantee applies: contact u
 
 ## Related articles
 
-- [Send a gift subscription](/articles/shop-gifts-rewards/send-a-gift-subscription)
-- [Choosing a plan](/articles/getting-started/choosing-a-plan)
-- [Gift cards](/articles/shop-gifts-rewards/gift-cards)
-- [Start a subscription](/articles/subscriptions/start-a-subscription)
+- [Send a gift subscription](/help/shop-gifts-rewards/send-a-gift-subscription)
+- [Choosing a plan](/help/getting-started/choosing-a-plan)
+- [Gift cards](/help/shop-gifts-rewards/gift-cards)
+- [Start a subscription](/help/subscriptions/start-a-subscription)

@@ -4,7 +4,7 @@ export default function sitemap() {
   const base = SITE_URL;
   return [
     { url: `${base}/` }, { url: `${base}/help` }, { url: `${base}/shop` }, { url: `${base}/plans` },
-    ...CATEGORIES.map((c) => ({ url: `${base}/articles/${c.slug}` })),
-    ...getAllArticles().map((a) => ({ url: `${base}/articles/${a.category}/${a.slug}`, lastModified: a.updated || undefined })),
+    ...CATEGORIES.map((c) => ({ url: `${base}/help/${c.slug}` })),
+    ...getAllArticles().map((a) => ({ url: `${base}/help/${a.category}/${a.slug}`, lastModified: a.updated || undefined })),
   ];
 }

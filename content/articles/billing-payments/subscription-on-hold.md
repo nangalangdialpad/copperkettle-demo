@@ -44,7 +44,7 @@ If your subscription stays on hold after you've added a working card, contact Co
 
 ## Related articles
 
-- [What happens if my payment fails?](/articles/billing-payments/failed-payment)
-- [How do I update my payment method?](/articles/billing-payments/update-payment-method)
-- [Pause your subscription](/articles/subscriptions/pause-your-subscription)
-- [Cancel your subscription](/articles/subscriptions/cancel-your-subscription)
+- [What happens if my payment fails?](/help/billing-payments/failed-payment)
+- [How do I update my payment method?](/help/billing-payments/update-payment-method)
+- [Pause your subscription](/help/subscriptions/pause-your-subscription)
+- [Cancel your subscription](/help/subscriptions/cancel-your-subscription)

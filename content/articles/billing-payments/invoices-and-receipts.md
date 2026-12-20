@@ -48,7 +48,7 @@ If you need a receipt with a different name or address for business expenses, up
 
 ## Related articles
 
-- [Do you charge sales tax?](/articles/billing-payments/sales-tax)
-- [Why was I charged twice?](/articles/billing-payments/why-was-i-charged-twice)
-- [When am I charged?](/articles/billing-payments/when-am-i-charged)
-- [Update your name or phone number](/articles/account/update-name-or-phone)
+- [Do you charge sales tax?](/help/billing-payments/sales-tax)
+- [Why was I charged twice?](/help/billing-payments/why-was-i-charged-twice)
+- [When am I charged?](/help/billing-payments/when-am-i-charged)
+- [Update your name or phone number](/help/account/update-name-or-phone)

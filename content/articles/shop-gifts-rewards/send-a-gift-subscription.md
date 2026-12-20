@@ -40,7 +40,7 @@ You pay the full amount when you buy: the per-delivery price multiplied by the n
 
 ## Related articles
 
-- [Gift subscriptions](/articles/shop-gifts-rewards/gift-subscriptions)
-- [Gift cards](/articles/shop-gifts-rewards/gift-cards)
-- [Choosing a grind](/articles/getting-started/choosing-a-grind)
-- [Where we ship](/articles/getting-started/where-we-ship)
+- [Gift subscriptions](/help/shop-gifts-rewards/gift-subscriptions)
+- [Gift cards](/help/shop-gifts-rewards/gift-cards)
+- [Choosing a grind](/help/getting-started/choosing-a-grind)
+- [Where we ship](/help/getting-started/where-we-ship)

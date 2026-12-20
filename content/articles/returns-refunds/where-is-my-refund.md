@@ -40,7 +40,7 @@ Refunds are issued at different points depending on the reason:
 
 ## Related articles
 
-- [Refund timelines](/articles/returns-refunds/refund-timelines)
-- [Refund to a gift card or store credit](/articles/returns-refunds/refund-to-gift-card-or-store-credit)
-- [Order statuses explained](/articles/orders-shipping/order-statuses-explained)
-- [Check my store credit balance](/articles/billing-payments/check-my-store-credit-balance)
+- [Refund timelines](/help/returns-refunds/refund-timelines)
+- [Refund to a gift card or store credit](/help/returns-refunds/refund-to-gift-card-or-store-credit)
+- [Order statuses explained](/help/orders-shipping/order-statuses-explained)
+- [Check my store credit balance](/help/billing-payments/check-my-store-credit-balance)

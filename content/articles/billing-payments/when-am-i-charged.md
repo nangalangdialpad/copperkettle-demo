@@ -43,7 +43,7 @@ If a renewal charge fails, we retry after 1 day and again after 3 days. After th
 
 ## Related articles
 
-- [What happens if my payment fails?](/articles/billing-payments/failed-payment)
-- [Why was I charged twice?](/articles/billing-payments/why-was-i-charged-twice)
-- [Renewal dates and the change cutoff](/articles/subscriptions/renewal-dates-and-cutoff)
-- [Check my renewal date](/articles/subscriptions/check-my-renewal-date)
+- [What happens if my payment fails?](/help/billing-payments/failed-payment)
+- [Why was I charged twice?](/help/billing-payments/why-was-i-charged-twice)
+- [Renewal dates and the change cutoff](/help/subscriptions/renewal-dates-and-cutoff)
+- [Check my renewal date](/help/subscriptions/check-my-renewal-date)

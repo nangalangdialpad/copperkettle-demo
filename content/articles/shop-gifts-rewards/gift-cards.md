@@ -44,7 +44,7 @@ If you'd rather give coffee directly, a gift subscription sends 3, 6 or 12 month
 
 ## Related articles
 
-- [Redeem a gift card](/articles/shop-gifts-rewards/redeem-a-gift-card)
-- [Gift subscriptions](/articles/shop-gifts-rewards/gift-subscriptions)
-- [Store credit](/articles/billing-payments/store-credit)
-- [Refunds to gift cards and store credit](/articles/returns-refunds/refund-to-gift-card-or-store-credit)
+- [Redeem a gift card](/help/shop-gifts-rewards/redeem-a-gift-card)
+- [Gift subscriptions](/help/shop-gifts-rewards/gift-subscriptions)
+- [Store credit](/help/billing-payments/store-credit)
+- [Refunds to gift cards and store credit](/help/returns-refunds/refund-to-gift-card-or-store-credit)

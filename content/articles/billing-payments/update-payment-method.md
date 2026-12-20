@@ -50,7 +50,7 @@ A card change doesn't affect orders that have already been placed and charged. Y
 
 ## Related articles
 
-- [What payment methods does Copperkettle accept?](/articles/billing-payments/accepted-payment-methods)
-- [What happens if my payment fails?](/articles/billing-payments/failed-payment)
-- [Why is my subscription on hold?](/articles/billing-payments/subscription-on-hold)
-- [When am I charged?](/articles/billing-payments/when-am-i-charged)
+- [What payment methods does Copperkettle accept?](/help/billing-payments/accepted-payment-methods)
+- [What happens if my payment fails?](/help/billing-payments/failed-payment)
+- [Why is my subscription on hold?](/help/billing-payments/subscription-on-hold)
+- [When am I charged?](/help/billing-payments/when-am-i-charged)

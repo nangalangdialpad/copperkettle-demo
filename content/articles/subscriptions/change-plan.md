@@ -46,7 +46,7 @@ Shipping is free in the US on every plan and $6 per delivery to Canada.
 
 ## Related articles
 
-- [Which subscription plan should I choose?](/articles/getting-started/choosing-a-plan)
-- [What is Roaster's Choice?](/articles/subscriptions/what-is-roasters-choice)
-- [Change your delivery frequency](/articles/subscriptions/change-delivery-frequency)
-- [Renewal dates and the change cutoff](/articles/subscriptions/renewal-dates-and-cutoff)
+- [Which subscription plan should I choose?](/help/getting-started/choosing-a-plan)
+- [What is Roaster's Choice?](/help/subscriptions/what-is-roasters-choice)
+- [Change your delivery frequency](/help/subscriptions/change-delivery-frequency)
+- [Renewal dates and the change cutoff](/help/subscriptions/renewal-dates-and-cutoff)

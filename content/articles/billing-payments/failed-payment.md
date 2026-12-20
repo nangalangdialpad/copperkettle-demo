@@ -48,6 +48,6 @@ Kettle, our chat assistant, can check whether your latest payment went through. 
 
 ## Related articles
 
-- [Why is my subscription on hold?](/articles/billing-payments/subscription-on-hold)
-- [How do I update my payment method?](/articles/billing-payments/update-payment-method)
-- [Why was I charged twice?](/articles/billing-payments/why-was-i-charged-twice)
+- [Why is my subscription on hold?](/help/billing-payments/subscription-on-hold)
+- [How do I update my payment method?](/help/billing-payments/update-payment-method)
+- [Why was I charged twice?](/help/billing-payments/why-was-i-charged-twice)

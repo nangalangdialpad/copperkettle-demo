@@ -42,6 +42,6 @@ If your bag arrived in a different grind from the one shown on your subscription
 
 ## Related articles
 
-- [Which grind should I choose?](/articles/getting-started/choosing-a-grind)
-- [Swap the coffee in your subscription](/articles/subscriptions/swap-your-coffee)
-- [Renewal dates and the change cutoff](/articles/subscriptions/renewal-dates-and-cutoff)
+- [Which grind should I choose?](/help/getting-started/choosing-a-grind)
+- [Swap the coffee in your subscription](/help/subscriptions/swap-your-coffee)
+- [Renewal dates and the change cutoff](/help/subscriptions/renewal-dates-and-cutoff)

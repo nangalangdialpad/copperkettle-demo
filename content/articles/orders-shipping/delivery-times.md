@@ -49,7 +49,7 @@ To see where your order is now, go to **My Account > Orders** or ask Kettle, our
 
 ## Related articles
 
-- [Shipping options and rates](/articles/orders-shipping/shipping-options-and-rates)
-- [Track my order](/articles/orders-shipping/track-my-order)
-- [Holiday shipping deadlines](/articles/orders-shipping/holiday-shipping-deadlines)
-- [Roast days and freshness](/articles/getting-started/roast-days-and-freshness)
+- [Shipping options and rates](/help/orders-shipping/shipping-options-and-rates)
+- [Track my order](/help/orders-shipping/track-my-order)
+- [Holiday shipping deadlines](/help/orders-shipping/holiday-shipping-deadlines)
+- [Roast days and freshness](/help/getting-started/roast-days-and-freshness)

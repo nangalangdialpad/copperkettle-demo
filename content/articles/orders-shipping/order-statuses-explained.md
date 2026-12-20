@@ -44,7 +44,7 @@ Open **My Account > Orders > View order** to see its status and tracking link. Y
 
 ## Related articles
 
-- [Track my order](/articles/orders-shipping/track-my-order)
-- [Change the shipping address on an order](/articles/orders-shipping/change-shipping-address-on-order)
-- [Cancel a shop order](/articles/orders-shipping/cancel-a-shop-order)
-- [Order says delivered but is missing](/articles/orders-shipping/order-says-delivered-but-missing)
+- [Track my order](/help/orders-shipping/track-my-order)
+- [Change the shipping address on an order](/help/orders-shipping/change-shipping-address-on-order)
+- [Cancel a shop order](/help/orders-shipping/cancel-a-shop-order)
+- [Order says delivered but is missing](/help/orders-shipping/order-says-delivered-but-missing)

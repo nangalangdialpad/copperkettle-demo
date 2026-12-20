@@ -44,7 +44,7 @@ A complete pour-over setup is the Burrline Hand Grinder, Pourwell Ceramic Drippe
 
 ## Related articles
 
-- [Setting up your Burrline Hand Grinder](/articles/shop-gifts-rewards/burrline-grinder-setup)
-- [Pourwell Dripper brewing guide](/articles/shop-gifts-rewards/pourwell-dripper-guide)
-- [Gear warranty](/articles/returns-refunds/gear-warranty)
-- [Return gear](/articles/returns-refunds/return-gear)
+- [Setting up your Burrline Hand Grinder](/help/shop-gifts-rewards/burrline-grinder-setup)
+- [Pourwell Dripper brewing guide](/help/shop-gifts-rewards/pourwell-dripper-guide)
+- [Gear warranty](/help/returns-refunds/gear-warranty)
+- [Return gear](/help/returns-refunds/return-gear)

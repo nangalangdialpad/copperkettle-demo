@@ -49,7 +49,7 @@ Your next renewal date is shown in **My Account > Subscriptions**. Kettle, our c
 
 ## Related articles
 
-- [How to check your renewal date](/articles/subscriptions/check-my-renewal-date)
-- [Skip a delivery](/articles/subscriptions/skip-a-delivery)
-- [Swap the coffee in your subscription](/articles/subscriptions/swap-your-coffee)
-- [Cancel your subscription](/articles/subscriptions/cancel-your-subscription)
+- [How to check your renewal date](/help/subscriptions/check-my-renewal-date)
+- [Skip a delivery](/help/subscriptions/skip-a-delivery)
+- [Swap the coffee in your subscription](/help/subscriptions/swap-your-coffee)
+- [Cancel your subscription](/help/subscriptions/cancel-your-subscription)

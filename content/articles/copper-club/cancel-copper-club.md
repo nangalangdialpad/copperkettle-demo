@@ -41,6 +41,6 @@ Copper Club renews automatically every year at $59. Cancelling turns off renewal
 
 ## Related articles
 
-- [What is Copper Club?](/articles/copper-club/what-is-copper-club)
-- [Cancel your subscription](/articles/subscriptions/cancel-your-subscription)
-- [Refund timelines](/articles/returns-refunds/refund-timelines)
+- [What is Copper Club?](/help/copper-club/what-is-copper-club)
+- [Cancel your subscription](/help/subscriptions/cancel-your-subscription)
+- [Refund timelines](/help/returns-refunds/refund-timelines)

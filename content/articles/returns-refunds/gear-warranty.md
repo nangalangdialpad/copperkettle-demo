@@ -21,7 +21,7 @@ The warranty doesn't cover accidental damage, such as dropping the kettle, runni
 
 ## Before you make a claim
 
-Many kettle problems can be fixed in a minute or two. Please try the steps in [Kettle troubleshooting before a warranty claim](/articles/returns-refunds/kettle-troubleshooting-before-warranty-claim) first.
+Many kettle problems can be fixed in a minute or two. Please try the steps in [Kettle troubleshooting before a warranty claim](/help/returns-refunds/kettle-troubleshooting-before-warranty-claim) first.
 
 ## How to make a warranty claim
 
@@ -43,7 +43,7 @@ If gear arrives broken or damaged, it isn't a warranty claim. Report it with a p
 
 ## Related articles
 
-- [Kettle troubleshooting before a warranty claim](/articles/returns-refunds/kettle-troubleshooting-before-warranty-claim)
-- [Return gear](/articles/returns-refunds/return-gear)
-- [Damaged order](/articles/orders-shipping/damaged-order)
-- [Return shipping costs](/articles/returns-refunds/return-shipping-costs)
+- [Kettle troubleshooting before a warranty claim](/help/returns-refunds/kettle-troubleshooting-before-warranty-claim)
+- [Return gear](/help/returns-refunds/return-gear)
+- [Damaged order](/help/orders-shipping/damaged-order)
+- [Return shipping costs](/help/returns-refunds/return-shipping-costs)

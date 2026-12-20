@@ -45,7 +45,7 @@ Copper Club is tied to the member's own account, so it is joined from that accou
 
 ## Related articles
 
-- [What is Copper Club?](/articles/copper-club/what-is-copper-club)
-- [Copper Club perks explained](/articles/copper-club/copper-club-perks)
-- [Gift cards](/articles/shop-gifts-rewards/gift-cards)
-- [Gift subscriptions](/articles/shop-gifts-rewards/gift-subscriptions)
+- [What is Copper Club?](/help/copper-club/what-is-copper-club)
+- [Copper Club perks explained](/help/copper-club/copper-club-perks)
+- [Gift cards](/help/shop-gifts-rewards/gift-cards)
+- [Gift subscriptions](/help/shop-gifts-rewards/gift-subscriptions)

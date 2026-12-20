@@ -14,14 +14,14 @@ export default function HelpHome() {
           const list = getArticlesIn(c.slug);
           return (
             <section key={c.slug} className="cat-card">
-              <h2><Link href={`/articles/${c.slug}`}>{c.name}</Link></h2>
+              <h2><Link href={`/help/${c.slug}`}>{c.name}</Link></h2>
               <p className="muted">{c.blurb}</p>
               <ul>
                 {list.slice(0, 5).map((a) => (
-                  <li key={a.slug} lang={a.lang}><Link href={`/articles/${c.slug}/${a.slug}`}>{a.title}</Link></li>
+                  <li key={a.slug} lang={a.lang}><Link href={`/help/${c.slug}/${a.slug}`}>{a.title}</Link></li>
                 ))}
               </ul>
-              <Link className="more" href={`/articles/${c.slug}`}>All {list.length} articles →</Link>
+              <Link className="more" href={`/help/${c.slug}`}>All {list.length} articles →</Link>
             </section>
           );
         })}

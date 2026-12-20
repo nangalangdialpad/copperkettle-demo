@@ -39,6 +39,6 @@ If your balance still doesn't look right, ask Kettle or contact Copperkettle Car
 
 ## Related articles
 
-- [Beans rewards](/articles/shop-gifts-rewards/beans-rewards)
-- [Merge duplicate accounts](/articles/account/merge-duplicate-accounts)
-- [Check my store credit balance](/articles/billing-payments/check-my-store-credit-balance)
+- [Beans rewards](/help/shop-gifts-rewards/beans-rewards)
+- [Merge duplicate accounts](/help/account/merge-duplicate-accounts)
+- [Check my store credit balance](/help/billing-payments/check-my-store-credit-balance)

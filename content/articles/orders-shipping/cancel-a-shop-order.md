@@ -39,11 +39,11 @@ Digital gift cards are delivered by email right away, so they can't be cancelled
 
 ## Subscription orders
 
-This article is about one-time shop orders. To stop a subscription, see [Cancel your subscription](/articles/subscriptions/cancel-your-subscription). Cancelling a subscription after its renewal charge doesn't stop that delivery.
+This article is about one-time shop orders. To stop a subscription, see [Cancel your subscription](/help/subscriptions/cancel-your-subscription). Cancelling a subscription after its renewal charge doesn't stop that delivery.
 
 ## Related articles
 
-- [Order statuses explained](/articles/orders-shipping/order-statuses-explained)
-- [Refund timelines](/articles/returns-refunds/refund-timelines)
-- [Love It Guarantee](/articles/returns-refunds/love-it-guarantee)
-- [Return gear](/articles/returns-refunds/return-gear)
+- [Order statuses explained](/help/orders-shipping/order-statuses-explained)
+- [Refund timelines](/help/returns-refunds/refund-timelines)
+- [Love It Guarantee](/help/returns-refunds/love-it-guarantee)
+- [Return gear](/help/returns-refunds/return-gear)

@@ -36,6 +36,6 @@ Without membership, the standard reply time is within 1 business day.
 
 ## Related articles
 
-- [Contact Copperkettle Care](/articles/getting-started/contact-copperkettle-care)
-- [Copper Club perks explained](/articles/copper-club/copper-club-perks)
-- [Damaged order](/articles/orders-shipping/damaged-order)
+- [Contact Copperkettle Care](/help/getting-started/contact-copperkettle-care)
+- [Copper Club perks explained](/help/copper-club/copper-club-perks)
+- [Damaged order](/help/orders-shipping/damaged-order)

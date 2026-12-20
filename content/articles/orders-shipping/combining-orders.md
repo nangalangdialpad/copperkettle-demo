@@ -36,7 +36,7 @@ If either order has already reached **Roasting**, it can't be cancelled and will
 Subscription deliveries and shop orders are separate orders, so a shop item can't be added to a subscription box. Instead:
 
 - Order the item from the Shop as a one-time order, or
-- If you'd like more coffee every time, change your plan. Plan changes take effect from your next renewal. See [Change your plan](/articles/subscriptions/change-plan).
+- If you'd like more coffee every time, change your plan. Plan changes take effect from your next renewal. See [Change your plan](/help/subscriptions/change-plan).
 
 ## Arriving on different days
 
@@ -44,7 +44,7 @@ Because orders are roasted and packed separately, two orders placed around the s
 
 ## Related articles
 
-- [Cancel a shop order](/articles/orders-shipping/cancel-a-shop-order)
-- [Shipping options and rates](/articles/orders-shipping/shipping-options-and-rates)
-- [Place a shop order](/articles/orders-shipping/place-a-shop-order)
-- [Order statuses explained](/articles/orders-shipping/order-statuses-explained)
+- [Cancel a shop order](/help/orders-shipping/cancel-a-shop-order)
+- [Shipping options and rates](/help/orders-shipping/shipping-options-and-rates)
+- [Place a shop order](/help/orders-shipping/place-a-shop-order)
+- [Order statuses explained](/help/orders-shipping/order-statuses-explained)

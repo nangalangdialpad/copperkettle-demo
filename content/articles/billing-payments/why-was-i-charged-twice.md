@@ -49,7 +49,7 @@ Please include the date and amount of each charge and any order numbers. If we f
 
 ## Related articles
 
-- [When am I charged?](/articles/billing-payments/when-am-i-charged)
-- [What happens if my payment fails?](/articles/billing-payments/failed-payment)
-- [Invoices and receipts](/articles/billing-payments/invoices-and-receipts)
-- [Refund timelines](/articles/returns-refunds/refund-timelines)
+- [When am I charged?](/help/billing-payments/when-am-i-charged)
+- [What happens if my payment fails?](/help/billing-payments/failed-payment)
+- [Invoices and receipts](/help/billing-payments/invoices-and-receipts)
+- [Refund timelines](/help/returns-refunds/refund-timelines)

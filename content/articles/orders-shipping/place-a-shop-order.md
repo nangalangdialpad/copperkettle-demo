@@ -37,7 +37,7 @@ You can follow your order at any time under **My Account > Orders**. ParcelPath,
 
 ## Related articles
 
-- [Shipping options and rates](/articles/orders-shipping/shipping-options-and-rates)
-- [Order statuses explained](/articles/orders-shipping/order-statuses-explained)
-- [Cancel a shop order](/articles/orders-shipping/cancel-a-shop-order)
-- [Track my order](/articles/orders-shipping/track-my-order)
+- [Shipping options and rates](/help/orders-shipping/shipping-options-and-rates)
+- [Order statuses explained](/help/orders-shipping/order-statuses-explained)
+- [Cancel a shop order](/help/orders-shipping/cancel-a-shop-order)
+- [Track my order](/help/orders-shipping/track-my-order)

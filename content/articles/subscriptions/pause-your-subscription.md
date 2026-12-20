@@ -42,6 +42,6 @@ Go to **My Account > Subscriptions > Manage** and choose **Resume now**. Your ne
 
 ## Related articles
 
-- [Skip a delivery](/articles/subscriptions/skip-a-delivery)
-- [Cancel your subscription](/articles/subscriptions/cancel-your-subscription)
-- [Renewal dates and the change cutoff](/articles/subscriptions/renewal-dates-and-cutoff)
+- [Skip a delivery](/help/subscriptions/skip-a-delivery)
+- [Cancel your subscription](/help/subscriptions/cancel-your-subscription)
+- [Renewal dates and the change cutoff](/help/subscriptions/renewal-dates-and-cutoff)

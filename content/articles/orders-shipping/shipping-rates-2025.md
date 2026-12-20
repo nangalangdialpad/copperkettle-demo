@@ -52,6 +52,6 @@ Chat with Kettle, our chat assistant, any time, or email Copperkettle Care at ca
 
 ## Related articles
 
-- [Shipping options and rates](/articles/orders-shipping/shipping-options-and-rates)
-- [Shipping to Canada](/articles/orders-shipping/shipping-to-canada)
-- [Delivery times](/articles/orders-shipping/delivery-times)
+- [Shipping options and rates](/help/orders-shipping/shipping-options-and-rates)
+- [Shipping to Canada](/help/orders-shipping/shipping-to-canada)
+- [Delivery times](/help/orders-shipping/delivery-times)

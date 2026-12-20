@@ -44,7 +44,7 @@ If your card is declined at checkout, check that the billing address matches the
 
 ## Related articles
 
-- [How do I update my payment method?](/articles/billing-payments/update-payment-method)
-- [When am I charged?](/articles/billing-payments/when-am-i-charged)
-- [How does store credit work?](/articles/billing-payments/store-credit)
-- [Currency for Canadian customers](/articles/billing-payments/currency-for-canadian-customers)
+- [How do I update my payment method?](/help/billing-payments/update-payment-method)
+- [When am I charged?](/help/billing-payments/when-am-i-charged)
+- [How does store credit work?](/help/billing-payments/store-credit)
+- [Currency for Canadian customers](/help/billing-payments/currency-for-canadian-customers)

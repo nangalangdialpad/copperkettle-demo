@@ -50,6 +50,6 @@ Refer a friend and you'll get $10 in store credit after their first delivery, wh
 
 ## Related articles
 
-- [Check my Beans balance](/articles/shop-gifts-rewards/check-my-beans-balance)
-- [Refer a friend](/articles/shop-gifts-rewards/refer-a-friend)
-- [Promo codes](/articles/billing-payments/promo-codes)
+- [Check my Beans balance](/help/shop-gifts-rewards/check-my-beans-balance)
+- [Refer a friend](/help/shop-gifts-rewards/refer-a-friend)
+- [Promo codes](/help/billing-payments/promo-codes)

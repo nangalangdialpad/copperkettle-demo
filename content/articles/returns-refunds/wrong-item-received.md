@@ -38,7 +38,7 @@ If the mistake was in the order itself, these options may help:
 
 ## Related articles
 
-- [Missing item in order](/articles/returns-refunds/missing-item-in-order)
-- [Damaged order](/articles/orders-shipping/damaged-order)
-- [Love It Guarantee](/articles/returns-refunds/love-it-guarantee)
-- [What is Roaster's Choice?](/articles/subscriptions/what-is-roasters-choice)
+- [Missing item in order](/help/returns-refunds/missing-item-in-order)
+- [Damaged order](/help/orders-shipping/damaged-order)
+- [Love It Guarantee](/help/returns-refunds/love-it-guarantee)
+- [What is Roaster's Choice?](/help/subscriptions/what-is-roasters-choice)

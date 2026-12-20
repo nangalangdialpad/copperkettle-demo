@@ -50,6 +50,6 @@ The warranty lasts 1 year from delivery. If a return is needed for a faulty kett
 
 ## Related articles
 
-- [Gear warranty](/articles/returns-refunds/gear-warranty)
-- [Return gear](/articles/returns-refunds/return-gear)
-- [Return shipping costs](/articles/returns-refunds/return-shipping-costs)
+- [Gear warranty](/help/returns-refunds/gear-warranty)
+- [Return gear](/help/returns-refunds/return-gear)
+- [Return shipping costs](/help/returns-refunds/return-shipping-costs)
