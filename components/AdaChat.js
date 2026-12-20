@@ -1,0 +1,16 @@
+// Loads the Ada Messaging widget when NEXT_PUBLIC_ADA_HANDLE is set (Vercel env var). No handle = no widget.
+// Based on Ada's Messaging Web SDK "module script" guide. If a demo customer is signed in, their details
+// are passed as metaFields (email, customer_id, first_name, is_copper_club) so Ada can use them as variables.
+export default function AdaChat() {
+  const handle = process.env.NEXT_PUBLIC_ADA_HANDLE;
+  if (!handle || !/^[a-z0-9-]+$/i.test(handle)) return null;
+  const code = `import { createAdaEmbedInterface } from "https://messaging-assets.ada.support/sdk.js";
+let metaFields = {};
+try {
+  const m = document.cookie.match(/(?:^|; )ck_demo=([^;]*)/);
+  if (m) metaFields = JSON.parse(decodeURIComponent(m[1]));
+} catch (e) {}
+const adaEmbed = createAdaEmbedInterface();
+await adaEmbed.start({ handle: ${JSON.stringify(handle)}, metaFields });`;
+  return <script type="module" dangerouslySetInnerHTML={{ __html: code }} />;
+}

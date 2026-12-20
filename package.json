@@ -1,0 +1,23 @@
+{
+  "name": "copperkettle-demo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Fictional coffee-subscription company used as a sandbox for learning Ada.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "check:articles": "node scripts/check-articles.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.1",
+    "gray-matter": "^4.0.3",
+    "marked": "^18.4.2",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
